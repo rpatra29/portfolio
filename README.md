@@ -27,6 +27,9 @@ npm install
 npm run dev
 ```
 
+Open the local URL printed in the terminal to view the site. Press `Ctrl+C`
+in that terminal to stop the development server.
+
 For a clean install using the exact versions in `package-lock.json`, run
 `npm ci` instead of `npm install`. This removes any existing `node_modules`
 directory before installing.
