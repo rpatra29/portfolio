@@ -2,7 +2,8 @@
 
 Personal portfolio website built with [Astro](https://astro.build), GSAP, and
 custom CSS. The site presents selected projects, experience, education, and
-about information in an interactive timeline-style layout. Hosted on Cloudflare Pages.
+about information in an interactive timeline-style layout. The included Wrangler
+configuration deploys the static site to Cloudflare Workers.
 
 Live site: [ritvikpatra.dev](https://ritvikpatra.dev)
 
