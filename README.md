@@ -44,11 +44,11 @@ npm run preview
 
 ## Project structure
 
-- `src/pages/index.astro` — main page
-- `src/layouts/Base.astro` — shared page layout
-- `src/components/` — Hero and Journey components
-- `src/data/` — checkpoints, projects, road, and social data
-- `src/styles/global.css` — global styles
+- [`src/pages/index.astro`](src/pages/index.astro) — main page
+- [`src/layouts/Base.astro`](src/layouts/Base.astro) — shared page layout
+- [`src/components/`](src/components/) — Hero and Journey components
+- [`src/data/`](src/data/) — checkpoints, projects, road, and social data
+- [`src/styles/global.css`](src/styles/global.css) — global styles
 
 The `site` value in `astro.config.mjs` sets the base URL used by the shared
 layout for canonical and Open Graph URLs. Update it if the production domain
