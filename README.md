@@ -49,6 +49,7 @@ npm run preview
 - [`src/components/`](src/components/) — Hero and Journey components
 - [`src/data/`](src/data/) — checkpoints, projects, road, and social data
 - [`src/styles/global.css`](src/styles/global.css) — global styles
+- [`public/`](public/) — static assets, including the profile photo and favicon
 
 The `site` value in `astro.config.mjs` sets the base URL used by the shared
 layout for canonical and Open Graph URLs. Update it if the production domain
