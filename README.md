@@ -51,6 +51,9 @@ npm run preview
 - [`src/styles/global.css`](src/styles/global.css) — global styles
 - [`public/`](public/) — static assets, including the profile photo and favicon
 
+Files in `public/` are copied to the site root. For example,
+`public/projects/keydance.jpg` is available at `/projects/keydance.jpg`.
+
 The `site` value in `astro.config.mjs` sets the base URL used by the shared
 layout for canonical and Open Graph URLs. Update it if the production domain
 changes.
