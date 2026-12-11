@@ -53,6 +53,9 @@ npm run preview
 
 Files in `public/` are copied to the site root. For example,
 `public/projects/keydance.jpg` is available at `/projects/keydance.jpg`.
+Project screenshots are listed in `src/data/projects.ts`; each media item has a
+site-root `src`, a display label, and alt text. Update the file in `public/` and
+its media entry together when adding or changing a screenshot.
 
 The `site` value in `astro.config.mjs` sets the base URL used by the shared
 layout for canonical and Open Graph URLs. Update it if the production domain
